@@ -147,3 +147,8 @@ ViceFi работает на **VODKA 0.7.6** и **0.7.5**. На версиях �
 Эмодзи — [Twemoji 14.0.2](https://github.com/twitter/twemoji) от Twitter, Inc. и участников проекта, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Часть PNG перекодирована, размер изменён для клавиатуры и редактора.
 
 ViceFi — неофициальный мод для одиночной игры. Проект не связан с Rockstar Games, Take-Two Interactive или упомянутыми сервисами. Файлы игры в комплект не входят.
+
+## 👨‍💻 Авторы
+
+- [Wennyxxx](https://github.com/Wennyxxx) — Автор проекта
+- [Codex](https://github.com/codex) от OpenAI — ИИ-помощник в разработке
