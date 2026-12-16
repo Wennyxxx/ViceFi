@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "iFruitDeck profile v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "url"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^(?!browser$|tab-)[a-z0-9][a-z0-9_-]{0,31}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "maxLength": 2048
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^#[a-fA-F0-9]{6}$",
+      "default": "#305083"
+    },
+    "icon": {
+      "enum": [
+        "letter",
+        "globe",
+        "paper",
+        "play",
+        "note"
+      ],
+      "default": "letter"
+    },
+    "zoom": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 1.6,
+      "default": 1.28
+    },
+    "scroll": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 2,
+      "default": 1
+    },
+    "controls": {
+      "enum": [
+        "normal",
+        "feed"
+      ],
+      "default": "normal"
+    },
+    "frameLimit": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 60,
+      "default": 32
+    },
+    "deviceMode": {
+      "description": "Optional override. Omit for automatic selection. Takes priority over the legacy mobile flag.",
+      "enum": [
+        "mobile",
+        "hybrid",
+        "desktop"
+      ]
+    },
+    "mobile": {
+      "type": "boolean",
+      "default": true
+    },
+    "fit": {
+      "type": "boolean",
+      "default": true
+    },
+    "hideScrollbars": {
+      "type": "boolean",
+      "default": true
+    },
+    "wrapText": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

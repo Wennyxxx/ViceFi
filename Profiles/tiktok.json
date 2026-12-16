@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "tiktok",
+  "name": "TikTok",
+  "url": "https://www.tiktok.com/",
+  "color": "#0D0E19",
+  "icon": "note",
+  "zoom": 1,
+  "fit": true,
+  "hideScrollbars": true,
+  "deviceMode": "hybrid",
+  "wrapText": true,
+  "scroll": 1,
+  "frameLimit": 32,
+  "controls": "feed"
+}

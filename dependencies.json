@@ -1,0 +1,21 @@
+{
+  "mods/iFruitDeck.dll": "06755b53e9ccdcfebd07559d8cfd5713785754866e92369c9a3a8c8204fe574d",
+  "mods/ReShade64.asi": "8e3c10272741eca46465777c0053590fde2f23ddd809f6277149b3fd042bb587",
+  "mods/iFruitDeck/Browser/atlas.rgba": "8a7a7e74652251927fc6be4f53f3067301f25578b6561186837b6afefe349fb8",
+  "mods/iFruitDeck/Browser/FrameSource.dll": "b7a9f80f2da0cdc589be6bd3c71bf3818184c9bdec572e5a7b17d9c808b62ad5",
+  "mods/iFruitDeck/Browser/Microsoft.Web.WebView2.Core.dll": "88a3b62f45225a811cdb85df6dfd95c2bff9a0e43e3b04f813b125eaca56cc9f",
+  "mods/iFruitDeck/Browser/Microsoft.Web.WebView2.WinForms.dll": "29fc954c3fde1749817d158f3dd5ebe9efd3b3ce9708d86092fb1e9f023a1cb0",
+  "mods/iFruitDeck/Browser/WebView2-LICENSE.txt": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55",
+  "mods/iFruitDeck/Browser/WebView2Loader.dll": "462b36fd1be6ca9f7563466a89e57c41ef4a4def3e0a84fa885d203aea4a3aaf",
+  "mods/iFruitDeck/Home/PortableHome.enabled": "b62d74d3f4c6df61ab92c8f3c724272ec450c1e8661ed1803079595d85db3494",
+  "mods/iFruitDeck/Home/vise.ini": "b25a8c22995b90876ec5297bfd98d38f93cfc9dde4ae44b15f0fc098de01e192",
+  "mods/iFruitDeck/Home/vise_core.dll": "afbe35e73fec3badb83279ea427a3f238a8b8123be813f873d29d0e2810a3a68",
+  "mods/iFruitDeck/Home/plugins/iFruitDeckHome.asi": "a0dd293ddd4765ea303e22cd09e7c533e5a611ad2a95fbd001435ec2f5a89eb5",
+  "mods/iFruitDeck/Home/profiles/1.0.2.1.json": "4716aff968e8541f5920d983673c901961a6a1db96353110e928ff70d6bdfa22",
+  "mods/iFruitDeck/Home/profiles/natives.1.0.2.1.json": "2ae5631f14f1c71ba3309ec6371226841128af288c10c6068c3819b2e24e15fd",
+  "mods/iFruitDeck/Home/scripts/ifruitdeck/globe.png": "877c6127a0ed15a6bfa665aa66bef2240f66e317f487cbdb3117e7d75d087fd7",
+  "mods/iFruitDeck/Home/scripts/ifruitdeck/letter.png": "b2eb09e475445494d492ce2e17137aaeb4f88b007a72f45a470825ad595fc1c5",
+  "mods/iFruitDeck/Home/scripts/ifruitdeck/note.png": "520e49829f92ec85686e11e15a6d2643a3f0f29710460fb5514d46253ae166e3",
+  "mods/iFruitDeck/Home/scripts/ifruitdeck/paper.png": "939e4f0c1fa11a0efbdc8990f9fd0cad0963f0d1d1505bf86f6d32026460e612",
+  "mods/iFruitDeck/Home/scripts/ifruitdeck/play.png": "a3a778571eb1deceb66cb277ac5d5638db6b38ac0a9a09abb068684e302ffd76"
+}

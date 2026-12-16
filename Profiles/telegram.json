@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "telegram",
+  "name": "Telegram",
+  "url": "https://web.telegram.org/k/",
+  "color": "#30A4DE",
+  "icon": "paper",
+  "zoom": 1,
+  "fit": true,
+  "hideScrollbars": true,
+  "deviceMode": "mobile",
+  "wrapText": false,
+  "scroll": 1,
+  "frameLimit": 32,
+  "controls": "normal"
+}

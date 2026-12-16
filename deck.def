@@ -1,0 +1,3 @@
+LIBRARY iFruitDeck.dll
+EXPORTS
+    iFruitDeckV2

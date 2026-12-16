@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "youtube",
+  "name": "YouTube",
+  "url": "https://m.youtube.com/",
+  "color": "#D40D28",
+  "icon": "play",
+  "zoom": 1,
+  "fit": true,
+  "hideScrollbars": true,
+  "deviceMode": "mobile",
+  "wrapText": true,
+  "scroll": 1,
+  "frameLimit": 32,
+  "controls": "normal"
+}

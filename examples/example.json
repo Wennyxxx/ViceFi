@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "example",
+  "name": "Example",
+  "url": "https://example.org/",
+  "color": "#215DB1",
+  "icon": "letter",
+  "mobile": true,
+  "fit": true,
+  "zoom": 1.2
+}
