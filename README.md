@@ -147,3 +147,8 @@ ViceFi code: [GPL-3.0-only](LICENSE). [Third-party credits and licenses](LICENSE
 [Twemoji 14.0.2](https://github.com/twitter/twemoji) graphics by Twitter, Inc. and contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Selected PNGs were re-encoded and scaled for the keyboard and editor.
 
 ViceFi is an unofficial single-player mod. It’s not affiliated with Rockstar Games, Take-Two Interactive or the services mentioned here. No game files are included.
+
+## 👨‍💻 Authors
+
+- [Wennyxxx](https://github.com/Wennyxxx) — Creator
+- [Codex](https://github.com/codex) by OpenAI — AI-assisted development
